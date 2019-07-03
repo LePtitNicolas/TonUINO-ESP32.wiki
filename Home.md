@@ -3,4 +3,5 @@
 **Fork :** [LePtitNicolas](https://github.com/LePtitNicolas/TonUINO-ESP32) -> [lrep](https://github.com/lrep/TonUINO-ESP32) -> [CKUL](https://github.com/CKUL/TonUINO-ESP32) -> [TonUINO](https://www.voss.earth/tonuino/)
 
 **Versions :**
+* 3.2.1 : local web page + init/error with color ring
 * 3.2.0 : English translation of the JukeBox3.0.ino file
